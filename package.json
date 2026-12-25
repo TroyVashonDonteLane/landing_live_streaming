@@ -1,0 +1,28 @@
+{
+  "name": "sass_landing_streaming",
+  "version": "1.0.0",
+  "description": "landing page",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "sass": "sass styles/index.scss public/index.css --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TroyVashonDonteLane/landing_live_streaming.git"
+  },
+  "keywords": [],
+  "author": "Mellow",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/TroyVashonDonteLane/landing_live_streaming/issues"
+  },
+  "homepage": "https://github.com/TroyVashonDonteLane/landing_live_streaming#readme",
+  "devDependencies": {
+    "sass": "^2.3.0"
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.6.0": true
+  }
+}
