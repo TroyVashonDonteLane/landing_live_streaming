@@ -1,0 +1,16 @@
+@use 'variables' as v;
+@use 'sass:color';
+
+%hover__white-opacity {
+    &:hover {
+        cursor: pointer;
+        color: color.change(v.$white_color, $alpha: 0.8);
+    }
+}
+
+%hover__white-opacity-icon {
+    &:hover {
+        cursor: pointer;
+        fill: color.change(v.$white_color, $alpha: 0.8);
+    }
+}

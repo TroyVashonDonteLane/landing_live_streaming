@@ -1,0 +1,9 @@
+@mixin d-flex($justify: center, $align: center, $wrap: nowrap, $direction: row, $row-gap: 0, $column-gap: 0) {
+    display: flex;
+    justify-content: $justify;
+    align-items: $align;
+    flex-wrap: $wrap;
+    flex-direction: $direction;
+    row-gap: $row-gap;
+    column-gap: $column-gap;
+}
