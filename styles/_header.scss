@@ -38,10 +38,11 @@
 
         &__links {
             flex-grow: 1;
+            flex-shrink: 0;
 
             .list {
-                @include m.d-flex(start, center, nowrap, row, 0, 95px);
-                padding: 0 0 0 100px;
+                @include m.d-flex(start, center, nowrap, row, 0, min(100px, 5vw));
+                padding: 0 0 0 min(100px, 5vw);
 
                 &__item {
                     &-link {
@@ -54,9 +55,17 @@
                     }
                 }
             }
+
+            @media (max-width: v.$media_lg) {
+                .list {
+                    @include m.d-flex(center, center, nowrap, row, 0, min(100px, 5vw));
+                    padding: 0 0 0 0;
+                }
+            }
         }
 
         .covid {
+            flex-shrink: 0;
             padding: 0 30px;
             height: 100%;
             border: {
@@ -84,7 +93,8 @@
                 &-icon {
                     width: 27px;
                     height: 28px;
-                    color: v.$white_color;
+                    fill: v.$white_color;
+                    transition: fill 0.3s ease;
 
                     @extend %hover__white-opacity-icon;
                 }

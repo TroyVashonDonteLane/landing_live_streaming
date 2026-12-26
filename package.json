@@ -20,6 +20,7 @@
   },
   "homepage": "https://github.com/TroyVashonDonteLane/landing_live_streaming#readme",
   "devDependencies": {
+    "parcel": "^2.16.4",
     "sass": "^2.3.0"
   },
   "allowScripts": {
