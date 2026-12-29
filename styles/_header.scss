@@ -1,6 +1,6 @@
 @use 'variables' as v;
 @use 'mixins' as m;
-@use 'placeholder';
+@use 'placeholders';
 @use 'sass:color';
 
 .header {
@@ -26,6 +26,10 @@
             border-right: 1px solid v.$white_color;
             @include m.d-flex(center, center);
 
+            @media (max-width: v.$media_sm) {
+                width: 188px;
+            }
+
             &-link {
                 font-weight: 500;
                 font-size: 25px;
@@ -33,12 +37,20 @@
                 transition: color 0.3s ease;
 
                 @extend %hover__white-opacity;
+
+                @media (max-width: v.$media_md) {
+                    @include m.font(20px);
+                }
             }
         }
 
         &__links {
             flex-grow: 1;
             flex-shrink: 0;
+
+            @media (max-width: v.$media_sm) {
+                display: none;
+            }
 
             .list {
                 @include m.d-flex(start, center, nowrap, row, 0, min(100px, 5vw));
@@ -58,8 +70,9 @@
 
             @media (max-width: v.$media_lg) {
                 .list {
-                    @include m.d-flex(center, center, nowrap, row, 0, min(100px, 5vw));
+                    margin: 0 20px;
                     padding: 0 0 0 0;
+                    @include m.d-flex(center, center, nowrap, row, 0, min(100px, 5vw));
                 }
             }
         }
@@ -72,8 +85,11 @@
                 left: 1px solid v.$white_color;
                 right: 1px solid v.$white_color;
             }
-
             @include m.d-flex(center, center);
+
+            @media (max-width: v.$media_sm) {
+                display: none;
+            }
 
             &__link {
                 font-weight: 700;
@@ -88,6 +104,10 @@
         .globe {
             width: 90px;
             @include m.d-flex(center, center);
+
+            @media (max-width: v.$media_sm) {
+                display: none;
+            }
 
             &__link {
                 &-icon {
