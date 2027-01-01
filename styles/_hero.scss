@@ -21,6 +21,12 @@
         background: url(../assets/images/cloud_alpha.png) 0 20%/contain no-repeat;
     }
 
+    @media (max-width: v.$media_sm) {
+        height: 720px;
+        padding: 130px 15px 0;
+        background: url(../assets/images/cloud_alpha.png) 0 20%/contain no-repeat;
+    }
+
     &__content {
         width: 900px;
         margin: 0 auto;
@@ -90,7 +96,7 @@
         @media (max-width: v.$media_sm) {
             .hero__title {
                 max-width: 300px;
-                @include m.font(50px, 600, v.$black_color);
+                @include m.font(45px, 600, v.$black_color);
             }
         }
 
@@ -99,7 +105,7 @@
         };
 
         @media (max-width: v.$media_sm) {
-            height: 350px;
+            height: 260px;
         };
     }
 
