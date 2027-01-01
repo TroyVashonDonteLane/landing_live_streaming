@@ -1,0 +1,85 @@
+@use 'variables' as v;
+@use 'mixins' as m;
+
+.work__section {
+    padding: 120px 20px 180px;
+
+    @media (max-width: v.$media_md) {
+        padding: 0 20px 185px;
+    }
+
+    .work {
+        text-align: center;
+
+        &__title {
+            margin: 0 0 80px 0;
+            font-weight: 400;
+            font-size: 60px;
+            color: v.$white_color;
+
+            @media (max-width: v.$media_sm) {
+                display: none;
+            }
+        }
+
+        &__cards-wrapper {
+            max-width: 930px;
+            margin: 0 auto;
+
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(2, 1fr);
+
+            grid-template-areas:
+                "analysis design development"
+                "maintenance testing integration";
+
+            place-items: center;
+
+            gap: 70px;
+
+            .card--analysis {
+                grid-area: analysis;
+                justify-self: start;
+            }
+
+            .card--design {
+                grid-area: design;
+            }
+
+            .card--development {
+                grid-area: development;
+                justify-self: end;
+            }
+
+            .card--maintenance {
+                grid-area: maintenance;
+                justify-self: start;
+            }
+
+            .card--testing {
+                grid-area: testing;
+            }
+
+            .card--integration {
+                grid-area: integration;
+                justify-self: end;
+            }
+
+            @media (max-width: v.$media_md) {
+                grid-template-columns: repeat(2, 1fr);
+                grid-template-rows: repeat(3, 1fr);
+
+                grid-template-areas:
+                    "development analysis"
+                    "design maintenance"
+                    "integration testing";
+                gap: 35px;
+
+                .card--analysis, .card--development, .card--maintenance, .card--integration {
+                    justify-self: center;
+                }
+            }
+        }
+    }
+}
