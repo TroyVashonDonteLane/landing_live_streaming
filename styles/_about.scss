@@ -1,0 +1,185 @@
+@use 'variables' as v;
+@use 'mixins' as m;
+
+.about__section {
+    padding: 145px 0 0 0;
+
+    .about {
+        margin: 0 auto;
+        @include m.d-flex(start, center, nowrap, column, 130px, 0);
+
+        &__quality {
+            width: 100%;
+            height: 400px;
+            padding: 0 0 0 15px;
+            background: url(../assets/images/desktop_alpha.webp) 100% 100% / contain no-repeat;
+
+            &-title {
+                padding: 0 0 10px 0;
+                @include m.font(45px, 400, v.$white_color);
+            }
+
+            &-desc {
+                max-width: 590px;
+                line-height: 1.5;
+                @include m.font(20px, 300, v.$white_color);
+            }
+
+            @media (max-width: v.$media_xl) {
+                background: linear-gradient(180deg, rgba(103, 143, 242, 1) 0%, rgba(87, 199, 133, 0) 50%),
+                    url(../assets/images/desktop_alpha.webp) 100% 45% / 500px no-repeat;
+            }
+
+            @media (max-width: v.$media_md) {
+                &-title {
+                    padding: 0 0 10px 0;
+                    @include m.font(35px, 400, v.$white_color);
+                }
+
+                &-desc {
+                    max-width: 500px;
+                    @include m.font(16px, 300, v.$white_color);
+                }
+
+                background: url(../assets/images/desktop_alpha.webp) 100% 100% / 450px no-repeat;
+            }
+
+            @media (max-width: v.$media_sm) {
+                &-desc {
+                    max-width: 320px;
+                }
+
+                background: url(../assets/images/desktop_alpha.webp) 150px 100% / 400px no-repeat;
+            }
+        }
+
+        &__touch {
+            position: relative;
+            width: 100%;
+            height: 520px;
+            padding: 0 15px 0;
+            @include m.d-flex(end, end, nowrap, column, 20px, 0);
+
+            &::before {
+                content: "";
+                @include m.position(absolute, -1, -1, top, left, 0, -200px);
+                width: 100%;
+                height: 100%;
+                background: url(../assets/images/phone_alpha.webp) 0 0 / contain no-repeat;
+                rotate: 15deg;
+            }
+
+            &-title {
+                padding: 0 0 10px 0;
+                @include m.font(45px, 400, v.$white_color);
+            }
+
+            &-desc {
+                max-width: 480px;
+                text-align: right;
+                line-height: 1.5;
+                @include m.font(20px, 300, v.$white_color);
+            }
+
+            @media (max-width: v.$media_xl) {
+                &::before {
+                    @include m.position(absolute, -1, -1, top, left, -35px, -380px);
+                }
+            }
+
+            @media (max-width: v.$media_lg) {
+                height  : 450px;
+                &::before {
+                    @include m.position(absolute, -1, -1, top, left, -35px, -400px);
+                }
+            }
+
+            @media (max-width: v.$media_md) {
+                height: 400px;
+                @include m.d-flex(start, end, nowrap, column, 20px, 0);
+
+                &-title {
+                    padding: 0 0 10px 0;
+                    @include m.font(35px, 400, v.$white_color);
+                }
+
+                &-desc {
+                    max-width: 340px;
+                    @include m.font(16px, 300, v.$white_color);
+                }
+
+                &::before {
+                    @include m.position(absolute, -1, -1, top, left, 0, -280px);
+                    background: url(../assets/images/phone_alpha.webp) 0 0 / 90% no-repeat;
+                    rotate: 65deg;
+                }
+            }
+
+            @media (max-width: v.$media_sm) {
+                &::before {
+                    @include m.position(absolute, -1, -1, top, left, 20px, -200px);
+                    background: url(../assets/images/phone_alpha.webp) -170px 0 / 125% no-repeat;
+                }
+            }
+
+            @media (max-width: v.$media_xs) {
+                height: 350px;
+
+                &::before {
+                    @include m.position(absolute, -1, -1, top, left, 100px, -200px);
+                    background: url(../assets/images/phone_alpha.webp) -25px 0 / 100% no-repeat;
+                }
+            }
+        }
+
+        &__approach {
+            width: 100%;
+            height: 800px;
+            padding: 0 0 0 15px;
+            background: url(../assets/images/cactus_alpha.webp) 100% 100% / contain no-repeat;
+
+            &-title {
+                padding: 200px 0 20px 0;
+                @include m.font(45px, 400, v.$white_color);
+            }
+
+            &-desc {
+                max-width: 730px;
+                line-height: 1.5;
+                @include m.font(20px, 300, v.$white_color);
+            }
+
+            @media (max-width: v.$media_lg) {
+                &-desc {
+                    max-width: 500px;
+                }
+            }
+
+            @media (max-width: v.$media_md) {
+                height: 730px;
+
+                &-title {
+                    padding: 50px 0 0 0;
+                    @include m.font(35px, 400, v.$white_color);
+                }
+
+                &-desc {
+                    padding: 0 15px 0 0;
+                    @include m.font(16px, 300, v.$white_color);
+                }
+
+                background: url(../assets/images/cactus_alpha.webp) 100% 100% / 320px no-repeat;
+            }
+
+            @media (max-width: v.$media_sm) {
+                height: 550px;
+
+                &-title {
+                    margin: 0;
+                }
+
+                background: url(../assets/images/cactus_alpha.webp) 100% 100% / 220px no-repeat;
+            }
+        }
+    }
+}
