@@ -32,9 +32,17 @@
         margin: 0 auto;
         @include m.position(relative, 1, -1, bottom, right, 20px, 0);
 
+        @media (max-width: v.$media_xl) {
+            width: 850px;
+        }
+
         .hero__title {
             @include m.font(110px, 700, v.$black_color);
             line-height: 1;
+
+            @media (max-width: v.$media_xl) {
+                @include m.font(100px, 700, v.$black_color);
+            }
         }
 
         .hero__action-btn {
